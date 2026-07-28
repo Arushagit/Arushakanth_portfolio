@@ -578,7 +578,7 @@ function HeroSection({ typed, scrollTo }: { typed: string; scrollTo: (id: string
               fontSize: "clamp(3rem, 8vw, 6.5rem)",
             }}
           >
-            ARUSHAKANTH
+            ARUSHA
           </motion.h1>
 
           {/* Typed role */}
