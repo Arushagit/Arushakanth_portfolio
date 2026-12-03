@@ -45,8 +45,8 @@ const PROJECTS: Project[] = [
       "Google Maps radius-based provider matching with arrival OTP verification.",
       "Razorpay (UPI/cards) with server-side signature verification and idempotent webhooks.",
     ],
-    github: "https://github.com/Arushagit",
-    demo: "https://arushakanth-arushagits-projects.vercel.app",
+    github: "https://github.com/Arushagit/hsbackend",
+    demo: "https://https://github.com/Arushagit/hsfrontend",
   },
   {
     id: 2,
