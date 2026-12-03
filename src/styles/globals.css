@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+/* ── Base resets ── */
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Montserrat', 'Poppins', system-ui, sans-serif;
+  background-color: #FFFFFF;
+  color: #111827;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-script {
+  font-family: 'Caveat', cursive;
+}
+
+/* ── Focus styles ── */
+:focus-visible {
+  outline: 2px solid #E10613;
+  outline-offset: 2px;
+}
+
+/* ── Selection ── */
+::selection {
+  background: #E10613;
+  color: #FFFFFF;
+}
+
+/* ── Custom scrollbar ── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #F7F8FA; }
+::-webkit-scrollbar-thumb { background: #E10613; border-radius: 999px; }
+::-webkit-scrollbar-thumb:hover { background: #0B1120; }

@@ -2,8 +2,8 @@
 
 :root {
   --font-size: 16px;
-  --background: #050505;
-  --foreground: #ffffff;
+  --background: #FFFFFF;
+  --foreground: #111827;
   --card: rgba(255, 255, 255, 0.03);
   --card-foreground: #ffffff;
   --popover: #0a0a0f;
