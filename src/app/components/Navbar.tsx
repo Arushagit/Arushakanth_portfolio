@@ -85,8 +85,8 @@ export default function Navbar({ activeSection, onNavigate }: NavbarProps) {
         {/* ── Right CTA + Mobile Toggle ── */}
         <div className="flex items-center gap-3">
           <a
-            href="/Arushakanth_S_Fullstack_developer.pdf"
-            download="Arushakanth_S_Fullstack_Developer.pdf"
+            href="/Arushakanth_S_Resume.pdf"
+            download="Arushakanth_S_Resume.pdf"
             className="hidden sm:inline-flex items-center gap-2 bg-[#E10613] hover:bg-[#C40510] text-white font-bold text-xs px-5 py-2.5 rounded-full shadow-[0_6px_18px_rgba(225,6,19,0.28)] transition-all duration-200 hover:-translate-y-0.5"
           >
             <Download size={14} />
