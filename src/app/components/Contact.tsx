@@ -235,6 +235,25 @@ export default function Contact({ onNavigate }: ContactProps) {
                     </p>
                   </div>
                 </div>
+
+                <div className="flex items-start gap-3.5">
+                  <div className="w-10 h-10 rounded-[10px] bg-[#E10613]/10 text-[#E10613] flex items-center justify-center shrink-0">
+                    <Linkedin size={17} />
+                  </div>
+                  <div className="min-w-0 flex-1">
+                    <p className="text-[10px] font-bold uppercase tracking-wider text-[#525866]">
+                      LinkedIn
+                    </p>
+                    <a
+                      href="https://www.linkedin.com/in/arushakanth-s-4187a02a5"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-sm font-bold text-[#111827] hover:text-[#E10613] break-all transition-colors"
+                    >
+                      linkedin.com/in/arushakanth-s-4187a02a5
+                    </a>
+                  </div>
+                </div>
               </div>
             </motion.div>
 
