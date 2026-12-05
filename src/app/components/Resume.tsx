@@ -69,8 +69,8 @@ export default function Resume() {
           </div>
 
           <a
-            href="/Arushakanth_S_Fullstack_developer.pdf"
-            download="Arushakanth_S_Fullstack_Developer.pdf"
+            href="/Arushakanth_S_Resume.pdf"
+            download="Arushakanth_S_Resume.pdf"
             className="self-start sm:self-auto inline-flex items-center gap-2 bg-[#E10613] hover:bg-[#C40510] text-white font-bold text-xs px-5 py-3 rounded-full shadow-[0_8px_20px_rgba(225,6,19,0.25)] transition-all duration-200 hover:-translate-y-0.5"
           >
             <Download size={14} />
